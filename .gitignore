@@ -5,5 +5,5 @@ node_modules
 *serviceAccountKey*.json
 *firebase-admin*.json
 
-.env*
 !.env.example
+config.bat
